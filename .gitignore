@@ -1,0 +1,11 @@
+# data (download from UCI)
+*.csv
+*.xlsx
+
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/

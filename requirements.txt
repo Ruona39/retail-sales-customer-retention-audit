@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+seaborn
+SQLAlchemy>=2.0,<2.1
+psycopg2-binary
+notebook
