@@ -1,7 +1,5 @@
-numpy
 pandas
+sqlalchemy
+psycopg2-binary
 matplotlib
 seaborn
-SQLAlchemy>=2.0,<2.1
-psycopg2-binary
-notebook
